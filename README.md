@@ -39,6 +39,7 @@ Full-featured platforms for creating music with AI.
 - **[Wondera](https://www.wondera.ai)** — AI music creation platform with style transfer and multi-track editing. `freemium`
 - **[Stable Audio](https://www.stableaudio.com)** — Stability AI's music and sound generation platform. High-quality, long-form audio. `freemium`
 - **[Google MusicFX](https://aitestkitchen.withgoogle.com/tools/music-fx)** — Google's experimental AI music generator powered by DeepMind's Lyria model. `free`
+- **[Flow Music AI](https://flowmusicai.pro/)** — Generates vocal songs and instrumentals from text prompts or original lyrics, with optional style blending. `paid`
 
 ## 🎧 Focus & Productivity Music
 
