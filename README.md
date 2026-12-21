@@ -81,6 +81,7 @@ Libraries and tools for building music-powered applications.
 - **[pretty-midi](https://github.com/craffel/pretty-midi)** — Python library for manipulating and analyzing MIDI data. Great for ML pipelines. `open source`
 - **[Suno API (Unofficial)](https://github.com/gcui-art/suno-api)** — Reverse-engineered API client for Suno. Use Suno's generation capabilities programmatically. `open source`
 - **[RunAPI Suno SDK](https://github.com/runapi-ai/suno-sdk)** — SDK for Suno text-to-music, cover audio, music extension, stem separation, custom voice, and related audio workflows. `open source`
+- **[ACE Music MCP](https://github.com/AceDataCloud/AceMusicMCP)** — Python MCP server for composing songs from a brief or lyrics, importing MIDI, and checking the original job by task ID. `open source client, paid generation`
 
 ## 📊 Audio Analysis & MIR
 
