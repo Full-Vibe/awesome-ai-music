@@ -77,6 +77,7 @@ Libraries and tools for building music-powered applications.
 - **[Tonal](https://github.com/tonaljs/tonal)** — Music theory library for JavaScript. Chords, scales, intervals, keys — everything you need for algorithmic composition. `open source`
 - **[music21](https://github.com/cuthbertLab/music21)** — Python toolkit for computational musicology. MIDI processing, score analysis, music theory. From MIT. `open source`
 - **[Mido](https://github.com/mido/mido)** — Python library for working with MIDI messages and files. Simple and reliable. `open source`
+- **[MartLLM MCP](https://martllm.com/docs/mcp)** — MCP server and OpenAI-compatible API over 75 music models, quoting the maximum cost of a call before it runs so a batch is priced first. `paid`
 - **[FluidSynth](https://www.fluidsynth.org/)** — Real-time software synthesizer based on SoundFont. Cross-platform, used in many music apps. `open source`
 - **[pretty-midi](https://github.com/craffel/pretty-midi)** — Python library for manipulating and analyzing MIDI data. Great for ML pipelines. `open source`
 - **[Suno API (Unofficial)](https://github.com/gcui-art/suno-api)** — Reverse-engineered API client for Suno. Use Suno's generation capabilities programmatically. `open source`
