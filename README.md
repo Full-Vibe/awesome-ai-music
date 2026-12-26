@@ -29,6 +29,7 @@ Full-featured platforms for creating music with AI.
 
 - **[Suno](https://suno.com)** — Full song generation with vocals, lyrics, and instrumentals from text prompts. The most popular AI music generator. `freemium`
 - **[Udio](https://www.udio.com)** — High-quality AI music generation with fine-grained control over style, structure, and arrangement. `freemium`
+- **[VocalMe](https://vocalme.app)** — AI Music Generator that turns a prompt or your lyrics into full songs with vocals. VocalMe `freemium`
 - **[AIVA](https://www.aiva.ai)** — AI composer specializing in orchestral, cinematic, and classical music. Used in film and game scoring. `freemium`
 - **[Soundraw](https://soundraw.io)** — AI music generator focused on customizable background tracks for content creators. Royalty-free. `paid`
 - **[Mubert](https://mubert.com)** — Real-time adaptive AI music streams. Good for apps, games, and content that needs dynamic soundtracks. `freemium`
